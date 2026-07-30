@@ -35,7 +35,6 @@ The "Hospital Management System" is a console-based application developed in **C
 
 * Source Code (.c files)
 * Documentation (.docx)
-* Data Files (.dat)
 * README.md
 
 ▶️ How to Run
@@ -48,7 +47,7 @@ The "Hospital Management System" is a console-based application developed in **C
 
 📄 Documentation
 
-A detailed project report containing the project overview, implementation details, functions used, and output screenshots is included in **Hospital_Management_System_Documentation.docx**.
+A detailed project report containing the project overview, implementation details, functions used, and output screenshots is included in **Project Report.docx**.
 
 📸 Output
 
